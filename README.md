@@ -11,4 +11,5 @@ You can click the Preview link to take a look at your changes.
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=PaimonLumine&size_weight=0.3&count_weight=0.7)
 
-https://ghfind.com/api/card/mini/paimonlumine?variant=radar&theme=dark&lang=zh&v=1795969281222
+[![GitHub Roast 评分卡](https://ghfind.com/api/card/mini/paimonlumine?variant=radar&theme=dark&lang=zh)](https://ghfind.com/u/paimonlumine?ref=badge)
+
